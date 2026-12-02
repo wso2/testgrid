@@ -24,7 +24,7 @@ Parameters:
       - Postgres-12.22
       - Postgres-15.14
       - Postgres-16.14
-      - Postgres-17.4
+      - Postgres-17.12
       - Postgres-17.6
       - Postgres-18.0
       - Oracle-SE2-19.0
@@ -205,8 +205,8 @@ Mappings:
       DBEngine: "postgres_15.14"
     Postgres-16.14:
       DBEngine: "postgres_16.14"
-    Postgres-17.4:
-      DBEngine: "postgres_17.4"
+    Postgres-17.12:
+      DBEngine: "postgres_17.12"
     Postgres-17.6:
       DBEngine: "postgres_17.6"
     Postgres-18.0:
