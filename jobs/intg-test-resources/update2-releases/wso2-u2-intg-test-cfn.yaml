@@ -218,7 +218,7 @@ Mappings:
     RHEL8:
       img: ami-077a8c9eeb949d9d6
     RHEL9:
-      img: ami-07aa0998b75b559e0
+      img: ami-0a2fa61557e026900
     RHEL10:
       img: ami-03828cfec46dbf930
     SUSE:
